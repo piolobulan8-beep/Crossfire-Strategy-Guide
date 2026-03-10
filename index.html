@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crossfire Strategy Guide</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0d0d0d;
+            color: #e6e6e6;
+        }
+
+        header {
+            background-color: #35947e61;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            display: none; /* Hide all sections by default */
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 900px;
+            background-color: #1a1a1a;
+            border-radius: 10px;
+        }
+
+        section.active {
+            display: block; /* Show the active section */
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #222;
+            color: #fff;
+        }
+
+        h1, h2 {
+            margin-bottom: 10px;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Crossfire Strategy Guide</h1>
+        <nav>
+            <a onclick="showSection('strategy')">Strategy</a>
+            <a onclick="showSection('maps')">Maps</a>
+            <a onclick="showSection('weapons')">Weapons</a>
+            <a onclick="showSection('tips')">Beginner Tips</a>
+        </nav>
+    </header>
+
+    <section id="strategy" class="active">
+        <h2>Team Strategy</h2>
+        <p>Winning in Crossfire isn’t just about shooting skills—team coordination is key. Divide roles between attackers and defenders, communicate via voice or chat, and plan ambush points to control the map.</p>
+    </section>
+
+    <section id="maps">
+        <h2>Popular Maps</h2>
+        <ul>
+            <li>Black Widow: Great for long-range sniper battles.</li>
+            <li>Italy: Perfect for close-quarters team fights.</li>
+            <li>Sub Base: Balanced map for both attack and defense.</li>
+            <li>Mexico: Offers many flanking routes for advanced players.</li>
+        </ul>
+    </section>
+
+    <section id="weapons">
+        <h2>Weapons Guide</h2>
+        <ul>
+            <li>AK-47: High damage, good for mid-range combat.</li>
+            <li>M4A1: Reliable for beginners, low recoil.</li>
+            <li>AWP: Powerful sniper rifle, best for holding key positions.</li>
+            <li>Grenades: Useful for clearing rooms or blocking enemy paths.</li>
+        </ul>
+    </section>
+
+    <section id="tips">
+        <h2>Beginner Tips</h2>
+        <ol>
+            <li>Always check corners—don’t rush blindly.</li>
+            <li>Practice recoil control with your favorite weapon.</li>
+            <li>Use maps to memorize spawn points and choke points.</li>
+            <li>Work with your team instead of going solo.</li>
+        </ol>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Crossfire Strategy Guide</p>
+    </footer>
+
+    <script>
+        function showSection(id) {
+            // Hide all sections
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => section.classList.remove('active'));
+
+            // Show the clicked section
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+</body>
+</html>
